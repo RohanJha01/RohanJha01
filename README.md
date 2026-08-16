@@ -1,4 +1,4 @@
-# Rohan
+## Rohan Kumar Jha
 
 B.Tech CSE student focused on maining and deep-diving into C++.
 
